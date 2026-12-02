@@ -110,6 +110,11 @@ a.ibtn{text-decoration:none}
 .card{display:flex;flex-direction:column;justify-content:flex-start}
 @media(min-width:760px){.card.feat:first-child{grid-column:span 2}.card.feat:nth-child(2) .thumb{flex:1;aspect-ratio:auto;min-height:200px}.card.feat:first-child .meta h3{font-size:26px}}
 [hidden]{display:none!important}
+.thumb .desc{position:absolute;inset:auto 0 0 0;z-index:1;margin:0;padding:40px 64px 13px 15px;font-size:14px;line-height:1.4;color:#f1f3fa;
+background:linear-gradient(transparent,rgba(5,7,16,.78) 40%,rgba(5,7,16,.92));opacity:0;transform:translateY(8px);transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.card:hover .desc,.card:focus-visible .desc{opacity:1;transform:none}
+.mini .thumb .desc{font-size:12px;padding:28px 50px 9px 11px}
+.meta{padding-bottom:10px}
 .more{margin-top:clamp(40px,5vw,64px)}
 .more-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .eyebrow{display:block;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--or2);margin-bottom:8px}
@@ -335,9 +340,10 @@ const CARDS=W.map((w,i)=>`
    ${w.f!=="l"?`<div class="bg" style="background-image:url(media/${w.id}.jpg)"></div>`:""}
    <img src="media/${w.id}.jpg" alt="">
    <video muted loop playsinline preload="none" data-src="media/${w.id}.mp4"></video>
+   <p class="desc">${esc(w.d)}</p>
    <span class="tag${w.feat?" ft":""}">${w.feat?"Featured · ":""}${esc(label[w.k])}</span><span class="play">${PLAY}</span>
   </div>
-  <div class="meta"><h3>${esc(w.t)}</h3><div class="cl">${esc(w.c)}</div><p>${esc(w.d)}</p></div>
+  <div class="meta"><h3>${esc(w.t)}</h3><div class="cl">${esc(w.c)}</div></div>
  </button>`);
 $("#grid").innerHTML=CARDS.slice(0,8).join("");$("#grid2").innerHTML=CARDS.slice(8).join("");
 document.querySelectorAll("#grid2 .card").forEach(c=>c.classList.add("mini"));
