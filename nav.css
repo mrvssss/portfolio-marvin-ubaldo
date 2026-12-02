@@ -129,3 +129,33 @@ filter:blur(60px);mix-blend-mode:screen;animation:spin 48s linear infinite}
 .tag,.play{background:radial-gradient(120% 100% at 20% 0%,rgba(255,255,255,.3),rgba(255,255,255,0) 55%),rgba(10,12,30,.5)!important;border:0!important;
  box-shadow:inset 1px 1px 0 rgba(255,255,255,.65),inset 0 0 0 1px rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.3)!important;backdrop-filter:blur(8px) saturate(180%)!important;-webkit-backdrop-filter:blur(8px) saturate(180%)!important}
 .tag.ft{background:radial-gradient(120% 100% at 20% 0%,rgba(255,255,255,.6),rgba(255,255,255,0) 50%),linear-gradient(135deg,#ff6a1a,#ffa14d)!important}
+
+/* ---------- mobile polish ---------- */
+.tn-bar{backdrop-filter:blur(22px) saturate(190%) brightness(.95)!important;-webkit-backdrop-filter:blur(22px) saturate(190%) brightness(.95)!important}
+.lgx .tn-bar{backdrop-filter:url(#lg-refract) blur(20px) saturate(200%) brightness(.95)!important}
+@media(max-width:760px){
+ /* filters: one swipeable capsule row instead of a wrapped oval */
+ .filters{display:flex!important;flex-wrap:nowrap!important;width:auto!important;max-width:100%!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;
+  mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ .filters::-webkit-scrollbar{display:none}
+ .filters button{flex:none;scroll-snap-align:start;white-space:nowrap;min-height:40px;padding:0 14px}
+ .topnav{top:10px;margin-top:10px}
+ .tn-bar{height:58px;padding:0 7px 0 8px}
+ .tn-brand b{width:40px;height:40px}
+ .tn-hire{height:40px;padding:0 15px;font-size:14px}
+ .tn-search,.tn-menu{width:40px;height:40px}
+ .tn-right{gap:6px}
+ html{scroll-padding-top:80px}
+ .sec-h h2{font-size:30px}
+ .card,.tool,.stat,.svc>div,.about .txt{border-radius:24px!important}
+ .reel{border-radius:24px!important}
+ .portrait{border-radius:28px!important}
+}
+@media(max-width:760px){
+ .cta{gap:9px}
+ .cta .btn.pri{padding:0 16px}
+ .cta .ibtn{width:44px;height:44px}
+ footer{padding-inline:20px;line-height:1.6}
+ .contact .pill{font-size:13px;padding:8px 14px}
+}
+@media(max-width:380px){.cta .btn.pri{padding:0 13px;font-size:14px}.cta .ibtn{width:42px;height:42px}}
