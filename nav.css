@@ -159,17 +159,3 @@ filter:blur(60px);mix-blend-mode:screen;animation:spin 48s linear infinite}
  .contact .pill{font-size:13px;padding:8px 14px}
 }
 @media(max-width:380px){.cta .btn.pri{padding:0 13px;font-size:14px}.cta .ibtn{width:42px;height:42px}}
-
-/* ---------- restrained background ---------- */
-.sky{background:radial-gradient(110% 70% at 50% 120%,#101a4a 0%,#090c1e 50%,#06070f 80%)!important}
-.sky .aurora,.sky .stars,.sky .spot,.sky .o4,.sky .o5{display:none!important}
-.sky .orb{mix-blend-mode:normal;filter:blur(120px)!important;animation-duration:70s!important}
-.sky .o1{opacity:.2!important;width:38vw;height:38vw}
-.sky .o2{opacity:.22!important;width:36vw;height:36vw}
-.sky .o3{opacity:.1!important}
-.sky .grain{opacity:.04}
-/* bento tiles keep their own surface */
-.grid .card{border-radius:24px!important}
-.grid .thumb{border-radius:0!important}
-.grid .card:hover{box-shadow:0 28px 60px -24px rgba(0,0,0,.9),0 0 0 1px rgba(255,161,77,.35)!important}
-@media(max-width:760px){.grid .card{border-radius:18px!important}}
